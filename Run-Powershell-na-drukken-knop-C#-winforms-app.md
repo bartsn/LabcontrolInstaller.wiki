@@ -17,6 +17,14 @@ Intypen van "Nuget System.Management.Automation" levert deze [link](https://www.
 <img width="731" height="600" alt="afbeelding" src="https://github.com/user-attachments/assets/61ff3982-1b3d-40aa-93af-8183d0a1d3ce" />
 
 <img width="970" height="260" alt="afbeelding" src="https://github.com/user-attachments/assets/5c36c882-7a75-4856-a90d-86faf9cc16c8" />
+Helaas is dat niet afdoende. Visual Studio 2026 herkent de code nog steeds niet.
+
+### Poging 2
+Geheel op de gok heb ik "nuget System.Management" maar ingetikt. Overeenkomstige nuget commando gevonden en ingetypt. Weer niet het gewenste resultaat.
+
+### Poging 3
+Zoeken op "use System.Management.Automation in C# winforms" leverde onder andere deze [link](https://stackoverflow.com/questions/66607550/system-management-automation-is-incompatible-with-net-core-3-1) op. Op deze pagina staat dat System.Management.Automation package niet bedoeld is om direct gebruikt te worden, waarbij er verwezen wordt naar de [Microsoft.PowerShell.SDK](https://www.nuget.org/packages/Microsoft.PowerShell.SDK/) package en naar een [pagina](https://stackoverflow.com/a/58211901/45375) met meer uitleg over alle opties die wel zouden moeten werken.
+
 
 
 
