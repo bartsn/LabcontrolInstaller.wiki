@@ -13,4 +13,10 @@ Op deze [pagina](https://learn.microsoft.com/en-us/answers/questions/294005/how-
 Kopiëren en plakken van de code in een C# winforms project werkt niet. De include "using System.Management.Automation;" wordt niet herkent.
 
 ### Poging 1
-Intypen van "Nuget System.Management.Automation" levert deze link op
+Intypen van "Nuget System.Management.Automation" levert deze [link](https://www.nuget.org/packages/system.management.automation/) op. Kies in deze pagina voor de PMC tab en kopieer de instructie. Vervolgens plakken in de Nuget console in Visual Studio, zoals hieronder is aangegeven.
+<img width="731" height="600" alt="afbeelding" src="https://github.com/user-attachments/assets/61ff3982-1b3d-40aa-93af-8183d0a1d3ce" />
+
+<img width="970" height="260" alt="afbeelding" src="https://github.com/user-attachments/assets/5c36c882-7a75-4856-a90d-86faf9cc16c8" />
+
+
+
