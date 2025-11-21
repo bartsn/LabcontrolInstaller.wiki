@@ -24,6 +24,10 @@ Geheel op de gok heb ik "nuget System.Management" maar ingetikt. Overeenkomstige
 
 ### Poging 3
 Zoeken op "use System.Management.Automation in C# winforms" leverde onder andere deze [link](https://stackoverflow.com/questions/66607550/system-management-automation-is-incompatible-with-net-core-3-1) op. Op deze pagina staat dat System.Management.Automation package niet bedoeld is om direct gebruikt te worden, waarbij er verwezen wordt naar de [Microsoft.PowerShell.SDK](https://www.nuget.org/packages/Microsoft.PowerShell.SDK/) package en naar een [pagina](https://stackoverflow.com/a/58211901/45375) met meer uitleg over alle opties die wel zouden moeten werken.
+Achtereenvolgens de volgende twee Nuget pakketten toegevoegd:
+1. NuGet\Install-Package Microsoft.PowerShell.SDK -Version 7.5.4
+2. NuGet\Install-Package PowerShellStandard.Library -Version 5.1.1
+Pas met de laatste gingen de rode kriebels onder de code weg. Of alleen het laatste pakket voldoende is dus onbekend.
 
 
 
