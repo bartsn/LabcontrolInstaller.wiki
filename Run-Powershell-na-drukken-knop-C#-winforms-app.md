@@ -27,7 +27,17 @@ Zoeken op "use System.Management.Automation in C# winforms" leverde onder andere
 Achtereenvolgens de volgende twee Nuget pakketten toegevoegd:
 1. NuGet\Install-Package Microsoft.PowerShell.SDK -Version 7.5.4
 2. NuGet\Install-Package PowerShellStandard.Library -Version 5.1.1
-Pas met de laatste gingen de rode kriebels onder de code weg. Of alleen het laatste pakket voldoende is dus onbekend.
+Pas met de laatste gingen de rode kriebels onder using instructies weg. 
+
+Denkende dat het zo gefikst was, scroll ik naar beneden, waar helaas nieuwe rode kleurtjes ontstonden. Jammer!
+
+## Poging 4
+De code waarbij er een zgn. Pipeline gemaakt, zorgde voor de rode kleur. Na wat zoeken en wat door klikken, ben ik via de zoektekst "powershell sdk pipeline C# example", ben ik uiteindelijk op de volgende de [pagina](https://learn.microsoft.com/en-us/powershell/scripting/developer/windows-powershell-reference?view=powershell-7.5) uitgekomen. Deze pagina bevat een link naar de [runspaces](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-runspaces?view=powershell-7.5) uitleg en die info levert nieuwe aanknopingspunten. Code van een paar jaar geleden ziet er daar toch wel heel anders uit. Microsoft heeft de interface flink zitten aanpassen. De info waar verder naar gekeken wordt staat op:
+1. [Creating an InitialSessionState](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-an-initialsessionstate?view=powershell-7.5)
+2. [Creating a constrained runspace](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-a-constrained-runspace?view=powershell-7.5)
+3. [Creating multiple runspaces](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-multiple-runspaces?view=powershell-7.5)
+1.  
+
 
 
 
