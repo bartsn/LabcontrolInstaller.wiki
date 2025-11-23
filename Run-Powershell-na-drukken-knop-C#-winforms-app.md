@@ -31,12 +31,19 @@ Pas met de laatste gingen de rode kriebels onder using instructies weg.
 
 Denkende dat het zo gefikst was, scroll ik naar beneden, waar helaas nieuwe rode kleurtjes ontstonden. Jammer!
 
-## Poging 4
-De code waarbij er een zgn. Pipeline gemaakt, zorgde voor de rode kleur. Na wat zoeken en wat door klikken, ben ik via de zoektekst "powershell sdk pipeline C# example", ben ik uiteindelijk op de volgende de [pagina](https://learn.microsoft.com/en-us/powershell/scripting/developer/windows-powershell-reference?view=powershell-7.5) uitgekomen. Deze pagina bevat een link naar de [runspaces](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-runspaces?view=powershell-7.5) uitleg en die info levert nieuwe aanknopingspunten. Code van een paar jaar geleden ziet er daar toch wel heel anders uit. Microsoft heeft de interface flink zitten aanpassen. De info waar verder naar gekeken wordt staat op:
+## Interessante opties die misschien gaan werken
+Een makkie oplossing zal er waarschijnlijk niet zijn, dus maar weer verder zoeken. Het lijkt alsof Microsoft nog steeds bezig is de interface van de Powershell.sdk te herzien, waardoor er veel verschillende voorbeelden van het zou moeten werken rondzwerven op Internet.
+
+### Een eerste optie: werken met Runspace en Pipelines.
+De zoektocht is gestart op basis van de code waarbij er een zgn. Pipeline gemaakt, want dat zorgde voor de rode kleur. Na wat zoeken en wat door klikken, ben ik via de zoektekst "powershell sdk pipeline C# example", ben ik uiteindelijk op de volgende de [pagina](https://learn.microsoft.com/en-us/powershell/scripting/developer/windows-powershell-reference?view=powershell-7.5) uitgekomen. Deze pagina bevat een link naar de [runspaces](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-runspaces?view=powershell-7.5) uitleg en die info levert nieuwe aanknopingspunten. Code van een paar jaar geleden ziet er daar toch wel heel anders uit. Microsoft heeft de interface flink zitten aanpassen. De info waar verder naar gekeken wordt staat op:
 1. [Creating an InitialSessionState](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-an-initialsessionstate?view=powershell-7.5)
 2. [Creating a constrained runspace](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-a-constrained-runspace?view=powershell-7.5)
 3. [Creating multiple runspaces](https://learn.microsoft.com/en-us/powershell/scripting/developer/hosting/creating-multiple-runspaces?view=powershell-7.5)
-1.  
+
+### Een Runspace i.c.m. Administrator rights.
+Er is in een C# winforms app testen gedaan met bovenstaande links. Die geeft iets van output d.m.v het toevoegen van een Get-Parameter cmdlet aan de powershell omgeving en de output daarvan terug te sturen. Zeer waarschijnlijk wordt de powershell omgeving niet in administrator mode uitgevoerd.
+Dat lijkt wel te kunnen en wel via een addScript optie. Zie deze [link](https://learn.microsoft.com/en-us/answers/questions/1193329/how-to-run-powershell-with-admin-right)
+
 
 
 
