@@ -8,7 +8,7 @@ Op Internet vind ik twee manieren voor het aanmaken en starten van een process.
 
 ## starten via new Process
 Een manier is te beginnen met de aanmaak van een Process object, deze in te stellen en dan te starten:
-```
+```cs
 using (Process myProcess = new Process())
                 {
                     myProcess.StartInfo.UseShellExecute = false;
