@@ -34,6 +34,17 @@ var startInfo = new ProcessStartInfo()
 Process p = Process.Start(startInfo);
 ```
 
-
 # De output van process omleiden.
-https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.standardoutput?view=net-9.0
+Het [startinfo object/property heeft een aantal members waarmee je meldingen uit het process kunt omleiden. Dat zijn:
+```cs            
+process.StartInfo.RedirectStandardInput = true;
+process.StartInfo.RedirectStandardOutput = true;
+process.StartInfo.RedirectStandardError = true;
+```
+Daarnaast kun je nog aangeven of wel of niet een los command shell wilt zien:
+```cs            
+process.StartInfo.CreateNoWindow = true;
+process.StartInfo.UseShellExecute = false;
+```            
+Zie ook [bron](https://gist.github.com/AlexMAS/276eed492bc989e13dcce7c78b9e179d) van bovenstaande.
+Voor meer uitleg over de omleiding van de standardoutput zie deze [link](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.standardoutput?view=net-9.0)
