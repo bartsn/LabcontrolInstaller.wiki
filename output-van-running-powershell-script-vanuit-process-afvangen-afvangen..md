@@ -4,7 +4,7 @@ Met behulp van Process.start() kun je eenvoudig een powershell omgeving opstarte
 Klasse Process is een onderdeel van de .Net bibliotheek System.Diagnostics. De online documentatie over deze klasse vind je [hier](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process?view=net-9.0)
 Een 'myProcess' object maak je aan met de volgende code: `Process myProcess = new Process()`.
 Hierdoor wordt er een standaard omgeving gecreëerd, waaronder een [StartInfo](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.startinfo?view=net-9.0) property. Via de datamembers van dit [ProcessStartInfo](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.processstartinfo?view=net-9.0) object kun je de noodzakelijk executie parameters instellen.
-Op Internet vind ik twee manieren voor het aanmaken en starten van een process.
+Op Internet vind ik twee manieren voor het aanmaken en starten van een process. Het uiteindelijke resultaat is in beide gevallen hetzelfde: een omgeving waarin jouw applicatie runt, met een pointer die daarnaar toe wijst.
 
 ## starten via new Process
 Een manier is te beginnen met de aanmaak van een Process object, deze in te stellen en dan te starten:
