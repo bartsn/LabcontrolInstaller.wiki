@@ -20,6 +20,19 @@ using (Process myProcess = new Process())
 ```
 
 ## starten via new ProcessStartInfo
+Maar je kunt ook eerst alle parameters eerst instellen en dan meteen het process starten.
+
+```cs
+var startInfo = new ProcessStartInfo()
+{
+    FileName = "powershell.exe",
+    Arguments = $"-ExecutionPolicy ByPass -File \"{ps1File}\"",
+    UseShellExecute = false,
+    Verb = "runas",  // <--- elevation
+    RedirectStandardOutput = true
+};
+Process p = Process.Start(startInfo);
+```
 
 
 # De output van process omleiden.
