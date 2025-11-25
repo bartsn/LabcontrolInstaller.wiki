@@ -48,3 +48,45 @@ process.StartInfo.UseShellExecute = false;
 ```            
 Zie ook [bron](https://gist.github.com/AlexMAS/276eed492bc989e13dcce7c78b9e179d) van bovenstaande.
 Voor meer uitleg over de omleiding van de standardoutput zie deze [link](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.process.standardoutput?view=net-9.0)
+
+Op laatste genoemde link kun je ook vinden hoe uit de standard output stream moet lezen. Dat kan, naar keuze synchroon en asynchroon.
+Dat laatste is bij de installer gewenst, maar ik heb het idee dat gegeven voorbeeld wat aan de simpele kant is. 
+```cs    
+using System;
+using System.Diagnostics;
+
+public class Example
+{
+    public static void Main()
+    {
+        var p = new Process();
+        p.StartInfo.UseShellExecute = false;
+        p.StartInfo.RedirectStandardOutput = true;
+        string eOut = null;
+        p.StartInfo.RedirectStandardError = true;
+        p.ErrorDataReceived += new DataReceivedEventHandler((sender, e) =>
+                                   { eOut += e.Data; });
+        p.StartInfo.FileName = "Write500Lines.exe";
+        p.Start();
+
+        // To avoid deadlocks, use an asynchronous read operation on at least one of the streams.  
+        p.BeginErrorReadLine();
+        string output = p.StandardOutput.ReadToEnd();
+        p.WaitForExit();
+
+        Console.WriteLine($"The last 50 characters in the output stream are:\n'{output.Substring(output.Length - 50)}'");
+        Console.WriteLine($"\nError stream: {eOut}");
+    }
+}
+// The example displays the following output:
+//      The last 50 characters in the output stream are:
+//      'ritten: 99,80%
+//      Line 500 of 500 written: 100,00%
+//      '
+//
+//      Error stream: Successfully wrote 500 lines.
+```
+
+
+
+Op internet wordt asynchroon uitlezen op heel veel manieren uitgevoerd. Wat de beste wijze is, weet ik niet.
