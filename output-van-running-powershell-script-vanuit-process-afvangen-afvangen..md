@@ -10,17 +10,13 @@ Op Internet vind ik twee manieren voor het aanmaken en starten van een process.
 Een manier is te beginnen met de aanmaak van een Process object, deze in te stellen en dan te starten:
 ```cs
 using (Process myProcess = new Process())
-                {
-                    myProcess.StartInfo.UseShellExecute = false;
-                    // You can start any process, HelloWorld is a do-nothing example.
-                    myProcess.StartInfo.FileName = "C:\\HelloWorld.exe";
-                    myProcess.StartInfo.CreateNoWindow = true;
-                    myProcess.Start();
-                    // This code assumes the process you are starting will terminate itself.
-                    // Given that it is started without a window so you cannot terminate it
-                    // on the desktop, it must terminate itself or you can do it programmatically
-                    // from this application using the Kill method.
-                }
+{
+	myProcess.StartInfo.UseShellExecute = false;
+	// You can start any process, HelloWorld is a do-nothing example.
+	myProcess.StartInfo.FileName = "C:\\HelloWorld.exe";
+	myProcess.StartInfo.CreateNoWindow = true;
+	myProcess.Start();
+}
 ```
 
 ## starten via new ProcessStartInfo
