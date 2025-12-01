@@ -87,6 +87,8 @@ public class Example
 //      Error stream: Successfully wrote 500 lines.
 ```
 
+Voor informatie en een voorbeeld omtrent omleiden van de standaard input zie de [link](https://learn.microsoft.com/en-us/dotnet/api/system.diagnostics.processstartinfo.redirectstandardinput?view=net-10.0)
+
 
 
 Op internet wordt asynchroon uitlezen op heel veel manieren uitgevoerd. Wat de beste wijze is, weet ik niet.
