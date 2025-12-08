@@ -10,5 +10,7 @@ Onderstaande afbeelding laat de stappen zien:
 
 <img width="1920" height="743" alt="afbeelding" src="https://github.com/user-attachments/assets/12827c98-1474-483a-aa61-f9c28761fa0c" />
 
+# links
+https://www.powershellgallery.com/packages/AzureCodeSigning/0.2.15/Content/SignTool%5CSignTool.psm1
 
 
