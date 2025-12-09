@@ -12,7 +12,7 @@ https://learn.microsoft.com/en-us/answers/questions/1334905/c-process-how-to-exe
 
 ### Output via een temp-file
 
-https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installer-73aa59941feb
+
 
 https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_powershell_exe?view=powershell-5.1
 
