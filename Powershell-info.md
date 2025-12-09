@@ -31,9 +31,6 @@ Over downloaden van bestanden van een sharepoint: https://learn.microsoft.com/en
 En hier nog een sharepoint downloader: https://github.com/tuxramos/PowerShell/blob/main/downloadSharepointFolder.ps1
 
 
-Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
-En dit filmpje is ook interessant: https://www.youtube.com/watch?v=ME9IFR1OP98
-een introduction over inno setup (blog) : https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installer-73aa59941feb
 
 Nog wat CS spul:
 https://learn.microsoft.com/en-us/dotnet/standard/io/how-to-write-text-to-a-file
