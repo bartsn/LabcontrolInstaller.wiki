@@ -10,7 +10,21 @@ Onderstaande afbeelding laat de stappen zien:
 
 <img width="1920" height="743" alt="afbeelding" src="https://github.com/user-attachments/assets/12827c98-1474-483a-aa61-f9c28761fa0c" />
 
+# Digital signing
+Inno setup kan de software automatisch voorzien van digitale handtekeningen. Hoe zit dat met die digitale handtekeningen en wat is het gevolg als een installer of een ander stukje vreemde software niet digitaal ondertekend is. Dat weet ik nog niet goed genoeg. Op twee punten durf ik op moment van schrijven (9 december 2025 om 9:13 uur) te zeggen:
+1. Mijn verwachting is dat een moderne Windows machine na dubbelklikken gaat weigert om die externe software te installeren of uit te voeren. 
+2. Ik verwacht dat het nu nog wel mogelijk is om via "shift en rechtermuisknop" optie van het bestand aan of uit te zetten, waardoor windows alsnog tot executie overgaat. Maar dit punt stel ik maar even met iets minder zekerheid dan punt 1. Ik weet niet. tijd zal leren.
+
+Wil je geen gezeik, dan moet je jouw software digitaal ondertekenen. Het beste is als je daar een officieel certificaat voor koopt, die ergens tussen de 100 en 300 euro schijnt te kosten en beperkt houdbaar is. Dat ga ik dus niet doen. Uiteindelijk heb ik gevonden hoe je met Powershell icm met de signtool uit de Windows Kit, een selfcertificate of self-signing kan doen. of dat gaat helpen om totale weigering of verwijdering van de installer door Windows Defender, weet ik dus niet. Tijd zal het leren.
+
+## lins digital signing
+https://stackoverflow.com/questions/48946680/how-to-avoid-the-windows-defender-smartscreen-prevented-an-unrecognized-app-fro/66582477#66582477
+
 # links
 https://www.powershellgallery.com/packages/AzureCodeSigning/0.2.15/Content/SignTool%5CSignTool.psm1
+Een inno setup tut, met name interessant vanwege de signing:  https://www.youtube.com/watch?v=4s4rP9GYH0o
+En dit filmpje is ook interessant: https://www.youtube.com/watch?v=ME9IFR1OP98
+een introduction over inno setup (blog) : https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installer-73aa59941feb
+
 
 
