@@ -7,7 +7,7 @@ https://jrsoftware.org/ishelp
 # Logging
 Inno Setup kan het verloop van de installatie loggen. Hiervoor moeten er twee dingen gedaan worden, bleek na Googlen en wat getest:
 1. In het setupbestand van inno setup (een .iss bestand) moet je in de sectie [Setup] de volgende regel toevoegen: 'SetupLogging=yes'
-2. In datzelfde bestand moet je (waarschijnlijk) een nieuwe sectie waarin je Delphi (Pascal) code kan opnemen. Dat doe je door de tekst '[Code]'toe te voegen. Binnen deze sectie zet je onderstaande code:
+2. In datzelfde bestand moet je (waarschijnlijk) een nieuwe sectie waarin je Delphi (Pascal) code kan opnemen. Dat doe je door de tekst '[Code]'toe te voegen. Binnen deze sectie zet je onderstaande Delph code:
 
 ```delphi
 procedure CurStepChanged(CurStep: TSetupStep);
@@ -24,7 +24,8 @@ begin
   end;
 end; 
 ```
-
+Zonder de Delphi code wordt er niets gelogd, dat heb ik getest!
+De bron van bovenstaande informatie, vind je [hier](https://stackoverflow.com/questions/5116217/how-can-i-log-inno-setup-installations)
 
 # Noodzaak van Inno Setup logging.
 Dat is handig, want zolang de C# console applicatie binnen de installer nog niet is opgestart, wordt er ook nog niets gelogd. En dat is jammer gezien de test een voorlopige installer op zo wel de werkcomputer van Jan Kampen als van Toon Helmer. Beide konden (uiteindelijk) de installer niet uitvoeren, omdat de C# applicatie een passende .NET omgeving op de doelmachine nodig heeft. Daar konden de heren achter komen omdat ze computerexperts zijn. De gemiddelde Elektrotechniek is dat echt niet. En die laatste groep is dus juist de doelgroep.
