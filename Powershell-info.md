@@ -1,3 +1,11 @@
+Op deze wikipagina vind je allerlei informatie over werken met Powershell en powershell scripts.
+
+# Powershell en ontwikkelaars.
+
+Via Paul Klop een link gekregen naar deze site: https://learn.microsoft.com/en-us/dotnet/core/install/windows#users-and-developers
+Hier vind je info over het downloaden van de (juist) .NET core framework bedoeld om software te maken en te kunnen testen. Zie ook sectie over logging op de wiki pagina van inno setup in deze repo.
+
+
 # Ontwikkeling van een installatie script
 
 Ruim twee jaar ontwikkelen van Labcontrol heeft een interessant inzicht opgeleverd: het lastigste deel van de ontwikkeling is de vraag: hoe komt labcontrol op een student laptop. Nooit gedacht dat dit zo lastig is, maar dat is het wel. De eerste poging was een geschreven stap voor stap installatiehandleiding. Maar dat werkt niet. Er zijn te veel stappen nodig en het is moeilijk om de handleiding zo te schrijven dat studenten exact, letterlijk en zonder eigen interpretaties, de handleiding precies uitvoeren. Daarom begonnen met het maken van een installer. Inno Setup kan veel, maar is lastig. Batch van dos is toch wel te oud aan het worden en integreert niet meer lekker met Windows 10 of 11. Daarom gekozen voor de optie Powershell.
