@@ -4,6 +4,13 @@ https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installe
 #Inno Setup manual
 https://jrsoftware.org/ishelp
 
+# Logging
+Inno Setup kan het verloop van de installatie loggen. Dat is handig, want zolang de C# console applicatie binnen de installer nog niet is opgestart, wordt er ook nog niets gelogd. En dat is jammer gezien de test een voorlopige installer op zo wel de werkcomputer van Jan Kampen als van Toon Helmer. Beide konden (uiteindelijk) de installer niet uitvoeren, omdat de C# applicatie een passende .NET omgeving op de doelmachine nodig heeft.
+Hieronder staat een screenshot van de melding van een schone windows installatie (via docker) op de pc van Toon, en daarna de output van de pc van Jan. Eerst die van Toon:
+<img width="1669" height="945" alt="afbeelding" src="https://github.com/user-attachments/assets/0555796a-69c7-4ad6-b830-9a0aa4ff78ce" />
+en die van Jan:
+
+
 # Digital signing
 Inno setup kan de software automatisch voorzien van digitale handtekeningen. Hoe zit dat met die digitale handtekeningen en wat is het gevolg als een installer of een ander stukje vreemde software niet digitaal ondertekend is. Dat weet ik nog niet goed genoeg. Op twee punten durf ik op moment van schrijven (9 december 2025 om 9:13 uur) te zeggen:
 1. Mijn verwachting is dat een moderne Windows machine na dubbelklikken gaat weigert om die externe software te installeren of uit te voeren. 
