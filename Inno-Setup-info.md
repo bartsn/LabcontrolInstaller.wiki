@@ -28,7 +28,7 @@ Zonder de Delphi code wordt er niets gelogd, dat heb ik getest!
 De bron van bovenstaande informatie, vind je [hier](https://stackoverflow.com/questions/5116217/how-can-i-log-inno-setup-installations)
 
 # Noodzaak van Inno Setup logging.
-Dat is handig, want zolang de C# console applicatie binnen de installer nog niet is opgestart, wordt er ook nog niets gelogd. En dat is jammer gezien de test een voorlopige installer op zo wel de werkcomputer van Jan Kampen als van Toon Helmer. Beide konden (uiteindelijk) de installer niet uitvoeren, omdat de C# applicatie een passende .NET omgeving op de doelmachine nodig heeft. Daar konden de heren achter komen omdat ze computerexperts zijn. De gemiddelde Elektrotechniek is dat echt niet. En die laatste groep is dus juist de doelgroep.
+Dat is handig, want zolang de C# console applicatie binnen de installer nog niet is opgestart, wordt er ook nog niets gelogd. En dat is jammer gezien een test van een voorlopige installer op de werkcomputers van Jan Kampen en Toon Helmer. Beide konden (uiteindelijk) de installer niet uitvoeren, omdat de C# applicatie een passende .NET omgeving op de doelmachine nodig heeft. Daar konden de heren achterkomen omdat ze computerexperts zijn. De gemiddelde Elektrotechniek is dat echt niet. En die laatste groep is dus juist de doelgroep en dus is logging belangrijk om al doende te leren hoe verschillende windows versies reageren op de installer.
 
 Hieronder staat een screenshot van de melding van een schone windows installatie (via docker) op de pc van Toon, en daarna de output van de pc van Jan. Eerst die van Toon:
 <img width="1669" height="945" alt="afbeelding" src="https://github.com/user-attachments/assets/0555796a-69c7-4ad6-b830-9a0aa4ff78ce" />
