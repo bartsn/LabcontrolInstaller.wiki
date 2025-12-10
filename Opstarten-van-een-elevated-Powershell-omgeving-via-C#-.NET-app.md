@@ -8,8 +8,8 @@ Tijdens testen op andere computer is gebleken dat de doelmachine de juiste onder
 ## Welke dotnet omgeving heeft de doelmachine.
 Uit een kort onderzoek op Internet is gebleken dat je voor applicaties op alleen Windows machine waarschijnlijk het beste af bent met een .NET Framework, i.p.v. de .HET core platform. De detectie of en zo welke .NET versie een Windows computer heeft, schijnt nog niet zo makkelijk te zijn. Gelukkig zijn er twee tooltjes via Github verkrijgbaar
 
-https://github.com/EliteLoser/DotNetVersionLister
-https://github.com/jmalarcon/DotNetVersions
+1. https://github.com/EliteLoser/DotNetVersionLister
+2. https://github.com/jmalarcon/DotNetVersions
 
 ## Reden
 1. Opleuken van de command shell interface, met iets dat er wat acceptabeler eruit ziet.
