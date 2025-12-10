@@ -1,5 +1,15 @@
 ## Doel
-het opstarten van een powershell omgeving vanuit een WinForms app, dus niet vanuit een Console App.
+Zorgen dat er een elevated powershell omgeving wordt opgestart. De ontwikkeling is begonnen met aanmaken een C# Console App met de bedoeling deze om te werken naar een Winforms C# applicatie.
+
+# Een C# console applicatie.
+Het enige de console applicatie doet is het opstarten van een elevated proces waarin een Powershell omgeving het installatie script kan uitvoeren.
+Tijdens testen op andere computer is gebleken dat de doelmachine de juiste ondersteunde .NET omgeving nodig heeft. 
+
+## Welke dotnet omgeving heeft de doelmachine.
+Uit een kort onderzoek op Internet is gebleken dat je voor applicaties op alleen Windows machine waarschijnlijk het beste af bent met een .NET Framework, i.p.v. de .HET core platform. De detectie of en zo welke .NET versie een Windows computer heeft, schijnt nog niet zo makkelijk te zijn. Gelukkig zijn er twee tooltjes via Github verkrijgbaar
+
+https://github.com/EliteLoser/DotNetVersionLister
+https://github.com/jmalarcon/DotNetVersions
 
 ## Reden
 1. Opleuken van de command shell interface, met iets dat er wat acceptabeler eruit ziet.
