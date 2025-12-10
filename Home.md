@@ -1,6 +1,6 @@
 # Welcome to the LabcontrolInstaller wiki!
 
-Deze wiki hoort bij de ontwikkeling van de installer software voor Labcontrol. Het doel van een installer is het bieden van een eenvoudige manier om de benodigde Windows softwarepaketten en alle Python scripts op een willekeurige Windows 11 machine te krijgen.
+Deze wiki bevat alle referenties, ideeën, kladjes en ervaringen omtrent de ontwikkeling van een installer voor Labcontrol. Het doel: een eenvoudige manier bieden om alle benodigde software op de juiste manier op een willekeurige Windows 11 machine te krijgen.
 
 ## Reden ontwikkeling
 De Labcontrol is bedacht als tool die studenten Elektrotechniek kan ondersteunen met hun "labwerk" tijdens de studie. Tijdens de gehele opleiding, moeten studenten regelmatige taken moeten uitvoeren in één van de laboratoria van Elektrotechniek. Daarbij is nooit gedacht aan de noodzaak van een installer. Diverse pogingen om studenten handmatig de benodigde software te laten installeren, zijn nogal mislukt. Het probleem de stappen beschreven in de handleiding worden niet exact opgevolgd, waardoor het geheel niet goed werkt, bijvoorbeeld omdat er in het installatie pad een spatie voorkomt. Iets waar je pas later achterkomt. Een geschreven handleiding = Enorm geklier.
@@ -19,5 +19,3 @@ De voordelen:
 2. Installer start door erop dubbel te klikken. Geen geklooi met het intypen van commando's in een shell.
 Het concept is getest en werkt. 
 
-## Doel van deze wiki
-Deze wiki bevat alle referenties, ideeën, kladjes en ervaringen omtrent de ontwikkeling van de installer
