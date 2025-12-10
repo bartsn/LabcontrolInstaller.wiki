@@ -5,7 +5,34 @@ https://medium.com/@aleksej.gudkov/inno-setup-example-creating-a-simple-installe
 https://jrsoftware.org/ishelp
 
 # Logging
-Inno Setup kan het verloop van de installatie loggen. Dat is handig, want zolang de C# console applicatie binnen de installer nog niet is opgestart, wordt er ook nog niets gelogd. En dat is jammer gezien de test een voorlopige installer op zo wel de werkcomputer van Jan Kampen als van Toon Helmer. Beide konden (uiteindelijk) de installer niet uitvoeren, omdat de C# applicatie een passende .NET omgeving op de doelmachine nodig heeft.
+Inno Setup kan het verloop van de installatie loggen. Hiervoor moeten er twee dingen gedaan worden, bleek na Googlen en wat getest:
+1. In het setupbestand van inno setup (een .iss bestand) moet je in de sectie [Setup] de volgende regel toevoegen: 'SetupLogging=yes'
+2. In datzelfde bestand moet je (waarschijnlijk) een nieuwe sectie waarin je Delphi (Pascal) code kan opnemen. Dat doe je door de tekst '[Code]'toe te voegen. Binnen deze sectie zet je onderstaande code:
+(*
+Source - https://stackoverflow.com/a
+Posted by mirtheil, modified by community. See post 'Timeline' for change history
+Retrieved 2025-12-10, License - CC BY-SA 3.0
+*)
+
+procedure CurStepChanged(CurStep: TSetupStep);
+var
+  logfilepathname, logfilename, newfilepathname: string;
+begin
+  logfilepathname := ExpandConstant('{log}');
+  logfilename := ExtractFileName(logfilepathname);
+  newfilepathname := ExpandConstant('{app}\') + logfilename;
+
+  if CurStep = ssDone then
+  begin
+    FileCopy(logfilepathname, newfilepathname, false);
+  end;
+end; 
+
+
+
+# Noodzaak van Inno Setup logging.
+Dat is handig, want zolang de C# console applicatie binnen de installer nog niet is opgestart, wordt er ook nog niets gelogd. En dat is jammer gezien de test een voorlopige installer op zo wel de werkcomputer van Jan Kampen als van Toon Helmer. Beide konden (uiteindelijk) de installer niet uitvoeren, omdat de C# applicatie een passende .NET omgeving op de doelmachine nodig heeft. Daar konden de heren achter komen omdat ze computerexperts zijn. De gemiddelde Elektrotechniek is dat echt niet. En die laatste groep is dus juist de doelgroep.
+
 Hieronder staat een screenshot van de melding van een schone windows installatie (via docker) op de pc van Toon, en daarna de output van de pc van Jan. Eerst die van Toon:
 <img width="1669" height="945" alt="afbeelding" src="https://github.com/user-attachments/assets/0555796a-69c7-4ad6-b830-9a0aa4ff78ce" />
 en die van Jan:
