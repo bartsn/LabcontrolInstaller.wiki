@@ -4,6 +4,8 @@ Op deze wikipagina vind je allerlei informatie over werken met Powershell en pow
 
 Via Paul Klop een link gekregen naar deze site: https://learn.microsoft.com/en-us/dotnet/core/install/windows#users-and-developers
 Hier vind je info over het downloaden van de (juist) .NET core framework bedoeld om software te maken en te kunnen testen. Zie ook sectie over logging op de wiki pagina van inno setup in deze repo.
+Hier is de link om .NET te downloaden:
+https://dotnet.microsoft.com/en-us/download
 
 
 # Ontwikkeling van een installatie script
