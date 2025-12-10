@@ -8,12 +8,8 @@ https://jrsoftware.org/ishelp
 Inno Setup kan het verloop van de installatie loggen. Hiervoor moeten er twee dingen gedaan worden, bleek na Googlen en wat getest:
 1. In het setupbestand van inno setup (een .iss bestand) moet je in de sectie [Setup] de volgende regel toevoegen: 'SetupLogging=yes'
 2. In datzelfde bestand moet je (waarschijnlijk) een nieuwe sectie waarin je Delphi (Pascal) code kan opnemen. Dat doe je door de tekst '[Code]'toe te voegen. Binnen deze sectie zet je onderstaande code:
-(*
-Source - https://stackoverflow.com/a
-Posted by mirtheil, modified by community. See post 'Timeline' for change history
-Retrieved 2025-12-10, License - CC BY-SA 3.0
-*)
 
+```delphi
 procedure CurStepChanged(CurStep: TSetupStep);
 var
   logfilepathname, logfilename, newfilepathname: string;
@@ -27,7 +23,7 @@ begin
     FileCopy(logfilepathname, newfilepathname, false);
   end;
 end; 
-
+```
 
 
 # Noodzaak van Inno Setup logging.
