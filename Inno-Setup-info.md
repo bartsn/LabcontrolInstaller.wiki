@@ -9,6 +9,7 @@ Inno Setup kan het verloop van de installatie loggen. Dat is handig, want zolang
 Hieronder staat een screenshot van de melding van een schone windows installatie (via docker) op de pc van Toon, en daarna de output van de pc van Jan. Eerst die van Toon:
 <img width="1669" height="945" alt="afbeelding" src="https://github.com/user-attachments/assets/0555796a-69c7-4ad6-b830-9a0aa4ff78ce" />
 en die van Jan:
+<img width="945" height="532" alt="afbeelding" src="https://github.com/user-attachments/assets/3b84bd83-94be-4445-a852-1344293dbd2b" />
 
 
 # Digital signing
