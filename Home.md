@@ -24,8 +24,15 @@ TODO:
 1. digitale ondertekening
 2. Een detectie of .NET geïnstalleerd is en zo ja, welke. Eventueel downloaden en installeren van .NET
 
-#Alternatieve aanpak
-Vandaag (11-12-2025) bedacht ik een alternatieve aanpak:
-1. Downloaden en uitpakken van WinPython.
-2. Opstarten Jupyter Notebook
-3. Het openen van een notebook waarin instructies voor het clonen van de labcontrol repository (via GitPython en dat zit al in Winpython) en het installeren van RS VISA.
+# Een Alternatieve aanpak
+Een voordeel van WinPython is installatie heel simpel is: pak de zip uit in de gewenste doelmap. Geen wijzigingen in de registry van Windows. Handig, want als je ervan af wil is het de-installatie net zo eenvoudig: map verwijderen. In de loop van de tijd heb ik ontdekt dat je binnen jupyter notebooks command line-achtige commando's kunt uitvoeren. Sinds kort ben ik er achter dat WinPython ook GitPython standaard aan boord heeft. Dat alles bij elkaar genomen is genoeg om installatie op een compleet andere manier uit te voeren.
+1. De student download WinPython, bij voorkeur een slim versie en deblokkeert de self-extractor.
+2. De student voert de self-extractor uit. Keuze van de locatie en naam van doelmap is aan de student. Dat hoeft geen probleem, zijn als er maar geen spatie in mapnaam zit. De .dot versie (compacter, minder pakketten aan boord) vraagt wel om invoer doelmap.
+3. De student gaat naar de installatiemap en dubbelklikt op de jupyter notebook snelkoppeling.
+4. De student download een Jupyter Notebook bestand en voert die uit.
+5. Het notebook bestand voert de volgende zaken uit.
+a. Klonen van de labcontrol repository
+b. Het uitpakken en uitvoeren van de RS VISA installer
+c. Met pip install installeren van alle benodigde pakketten.
+
+Dit lijkt mij eigenlijk de eenvoudigste manier, omdat studenten dan direct werken met de doeltool.
